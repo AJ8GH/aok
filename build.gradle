@@ -57,4 +57,5 @@ dependencies {
   kover(project(y23))
   kover(project(y24))
   kover(project(y25))
+  kover(project(y26))
 }
