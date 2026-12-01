@@ -7,6 +7,6 @@ fun getInput(day: Int, vararg answers: Any) =
     when (idx) {
       answers.lastIndex -> Arguments.of(readInput(day), ans)
       0 -> Arguments.of(readExample(day), ans)
-      else -> Arguments.of(readExample(day, idx + 1), ans)
+      else -> Arguments.of(readExample(day, idx), ans)
     }
   }

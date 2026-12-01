@@ -1,12 +1,10 @@
 package io.github.aj8gh.aok.y24.d5
 
+import getInput
 import io.github.aj8gh.aok.util.DAY_5
 import io.github.aj8gh.aok.util.INPUT_PROVIDER_PART_1
 import io.github.aj8gh.aok.util.INPUT_PROVIDER_PART_2
-import io.github.aj8gh.aok.util.InputReader.Reader.readExample
-import io.github.aj8gh.aok.util.InputReader.Reader.readInput
 import org.junit.jupiter.params.ParameterizedTest
-import org.junit.jupiter.params.provider.Arguments
 import org.junit.jupiter.params.provider.MethodSource
 import kotlin.test.assertEquals
 
@@ -25,14 +23,9 @@ class Day5Test {
   companion object {
 
     @JvmStatic
-    private fun inputProviderPart1() = getInput(143, 4790)
+    private fun inputProviderPart1() = getInput(DAY_5, 143, 4790)
 
     @JvmStatic
-    private fun inputProviderPart2() = getInput(123, 6319)
-
-    private fun getInput(example: Int, answer: Int) = listOf(
-      Arguments.of(readExample(DAY_5), example),
-      Arguments.of(readInput(DAY_5), answer),
-    )
+    private fun inputProviderPart2() = getInput(DAY_5, 123, 6319)
   }
 }

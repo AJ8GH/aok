@@ -1,5 +1,6 @@
 package io.github.aj8gh.aok.y24.d4
 
+import getInput
 import io.github.aj8gh.aok.util.DAY_4
 import io.github.aj8gh.aok.util.INPUT_PROVIDER_PART_1
 import io.github.aj8gh.aok.util.INPUT_PROVIDER_PART_2
@@ -25,14 +26,9 @@ class Day4Test {
   companion object {
 
     @JvmStatic
-    private fun inputProviderPart1() = getInput(18, 2685)
+    private fun inputProviderPart1() = getInput(DAY_4, 18, 2685)
 
     @JvmStatic
-    private fun inputProviderPart2() = getInput(9, 2048)
-
-    private fun getInput(example: Int, answer: Int) = listOf(
-      Arguments.of(readExample(DAY_4), example),
-      Arguments.of(readInput(DAY_4), answer),
-    )
+    private fun inputProviderPart2() = getInput(DAY_4, 9, 2048)
   }
 }
