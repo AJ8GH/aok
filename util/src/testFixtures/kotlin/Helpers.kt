@@ -10,3 +10,11 @@ fun getInput(day: Int, vararg answers: Any) =
       else -> Arguments.of(readExample(day, idx), ans)
     }
   }
+
+fun getInputNumbered(
+  day: Int,
+  vararg exampleAnswers: Pair<Int, Any>,
+  answer: Any
+) = exampleAnswers.map { (exampleNumber, exampleAnswer) ->
+  Arguments.of(readExample(day, exampleNumber), exampleAnswer)
+} + Arguments.of(readInput(day), answer)

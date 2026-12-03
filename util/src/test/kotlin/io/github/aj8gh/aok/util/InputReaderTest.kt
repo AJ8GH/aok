@@ -21,6 +21,6 @@ class ReaderTest {
   @Test
   fun readExample_MultipleExamples() = assertEquals(
     listOf("test example 1 data", "test example 1 data"),
-    Reader.readExample(DAY_1, EXAMPLE_1)
+    Reader.readExample(DAY_1, EX1)
   )
 }

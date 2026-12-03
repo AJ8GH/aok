@@ -2,7 +2,7 @@ package io.github.aj8gh.aok.y24.d17
 
 import getInput
 import io.github.aj8gh.aok.util.DAY_17
-import io.github.aj8gh.aok.util.EXAMPLE_3
+import io.github.aj8gh.aok.util.EX3
 import io.github.aj8gh.aok.util.INPUT_PROVIDER_PART_1
 import io.github.aj8gh.aok.util.INPUT_PROVIDER_PART_2
 import io.github.aj8gh.aok.util.InputReader.Reader.readExample
@@ -37,7 +37,7 @@ Day17Test {
 
     @JvmStatic
     private fun inputProviderPart2() = listOf(
-      Arguments.of(readExample(DAY_17, EXAMPLE_3), 117440),
+      Arguments.of(readExample(DAY_17, EX3), 117440),
       Arguments.of(readInput(DAY_17), 156985331222018L),
     )
   }

@@ -19,7 +19,7 @@ class InputReader {
       else ir.read(EXAMPLE_N.format(day, example))
     }
 
-    fun readExample2(day: Int): List<String> = ir.read(EXAMPLE_N.format(day, EXAMPLE_2))
+    fun readExample2(day: Int): List<String> = ir.read(EXAMPLE_N.format(day, EX2))
 
     fun readExample(day: Int, example: Int): List<String> =
       ir.read(EXAMPLE_N.format(day, example))

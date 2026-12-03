@@ -1,7 +1,7 @@
 package io.github.aj8gh.aok.y25.d9
 
 import io.github.aj8gh.aok.util.DAY_9
-import io.github.aj8gh.aok.util.EXAMPLE_1
+import io.github.aj8gh.aok.util.EX1
 import io.github.aj8gh.aok.util.INPUT_PROVIDER_PART_1
 import io.github.aj8gh.aok.util.INPUT_PROVIDER_PART_2
 import io.github.aj8gh.aok.util.InputReader.Reader.readExample
@@ -33,7 +33,7 @@ class Day9Test {
 
     private fun getInput(example: Long, example1: Long, answer: Long) = listOf(
       Arguments.of(readExample(DAY_9), example),
-      Arguments.of(readExample(DAY_9, EXAMPLE_1), example1),
+      Arguments.of(readExample(DAY_9, EX1), example1),
       Arguments.of(readInput(DAY_9), answer),
     )
   }

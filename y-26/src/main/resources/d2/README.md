@@ -45,8 +45,6 @@ However, the robot's actual program is much longer. *Starting at a red waypoint,
 
 Your puzzle answer was `3315`.
 
-The first half of this puzzle is complete! It provides one gold star: ⭐
-
 --- Part Two ---
 -------------------------
 
@@ -74,3 +72,7 @@ Here are a few more examples:
 * The program `roygbvroygbvroygbv` could be rearranged for a total distance of *103*.
 
 Use the Elves' trick to rearrange the instructions in the program. Starting at a red waypoint, *what distance would the rearranged program cause the robot to travel?*
+
+Your puzzle answer was `5407`.
+
+Both parts of this puzzle are complete! They provide two gold stars: ⭐ ⭐
