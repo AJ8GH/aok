@@ -8,6 +8,7 @@ const val INPUT = "d%s/input.txt"
 const val EXAMPLE = "d%s/example.txt"
 const val EXAMPLE_N = "d%s/example-%s.txt"
 
+const val EX0 = 0
 const val EX1 = 1
 const val EX2 = 2
 const val EX3 = 3
@@ -20,6 +21,14 @@ const val EX9 = 9
 const val EX10 = 10
 const val EX11 = 11
 const val EX12 = 12
+const val EX13 = 13
+const val EX14 = 14
+const val EX15 = 15
+const val EX16 = 16
+const val EX17 = 17
+const val EX18 = 18
+const val EX19 = 19
+const val EX20 = 20
 
 const val DAY_1 = 1
 const val DAY_2 = 2

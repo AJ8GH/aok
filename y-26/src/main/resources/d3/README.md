@@ -82,8 +82,6 @@ Analyze your map of all the trees in the area. *How many squares does the map co
 
 Your puzzle answer was `352`.
 
-The first half of this puzzle is complete! It provides one gold star: ⭐
-
 --- Part Two ---
 -------------------------
 
@@ -154,3 +152,7 @@ This map contains *196* squares:
     #######
 
 Analyze your map again. Allowing for rotated squares, *how many squares does the map contain?*
+
+Your puzzle answer was `1794`.
+
+Both parts of this puzzle are complete! They provide two gold stars: ⭐ ⭐
