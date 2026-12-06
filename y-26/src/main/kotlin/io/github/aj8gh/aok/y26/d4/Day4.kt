@@ -6,12 +6,10 @@ fun part1(input: List<String>) = input.sumOf { minInstructions(it) }
 
 fun part2(input: List<String>) = 0
 
-private fun minInstructions(barcode: String): Int {
-  for (chunk in 1..barcode.length) {
-    if (validChunk(barcode, chunk)) return chunk
+private fun minInstructions(barcode: String) =
+  (1..barcode.length).first {
+    validChunk(barcode, it)
   }
-  return barcode.length
-}
 
 private fun validChunk(barcode: String, chunk: Int): Boolean {
   val chunks = barcode.chunked(chunk)
@@ -23,13 +21,7 @@ private fun validChunk(barcode: String, chunk: Int): Boolean {
   return true
 }
 
-private fun validChunks(a: String, b: String): Boolean {
-  for (i in a.indices) {
-    when {
-      i > b.lastIndex -> return true
-      a[i] == UNKNOWN || b[i] == UNKNOWN -> continue
-      a[i] != b[i] -> return false
-    }
+private fun validChunks(chunk1: String, chunk2: String) =
+  chunk1.zip(chunk2).all { (a, b) ->
+    a == UNKNOWN || b == UNKNOWN || a == b
   }
-  return true
-}
