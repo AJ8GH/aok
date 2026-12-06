@@ -23,7 +23,7 @@ class Day4Test {
   companion object {
 
     @JvmStatic
-    private fun inputProviderPart1() = getInput(DAY_4, 16, 0)
+    private fun inputProviderPart1() = getInput(DAY_4, 16, 7990)
 
     @JvmStatic
     private fun inputProviderPart2() = getInput(DAY_4, 0, 0)
