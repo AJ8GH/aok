@@ -42,8 +42,6 @@ Figure out the fewest number of instructions required to reprint each barcode in
 
 Your puzzle answer was `7990`.
 
-The first half of this puzzle is complete! It provides one gold star: ⭐
-
 --- Part Two ---
 -------------------------
 
@@ -73,3 +71,7 @@ Removing the extra whitespace leaves you with this long barcode:
 You still need to find the shortest sequence of instructions which causes the printer to eventually produce the barcode. In this example, this requires a minimum of *16* instructions, such as `rrovbrgogryybvro`.
 
 *What is the fewest number of instructions required to reprint the single giant barcode?*
+
+Your puzzle answer was `1729`.
+
+Both parts of this puzzle are complete! They provide two gold stars: ⭐ ⭐

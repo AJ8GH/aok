@@ -4,7 +4,8 @@ private const val UNKNOWN = '?'
 
 fun part1(input: List<String>) = input.sumOf { minInstructions(it) }
 
-fun part2(input: List<String>) = 0
+fun part2(input: List<String>) = minInstructions(input.joinToString(""))
+
 
 private fun minInstructions(barcode: String) =
   (1..barcode.length).first {

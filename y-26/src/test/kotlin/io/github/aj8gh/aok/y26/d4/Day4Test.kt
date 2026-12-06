@@ -1,7 +1,9 @@
 package io.github.aj8gh.aok.y26.d4
 
 import getInput
+import getInputNumbered
 import io.github.aj8gh.aok.util.DAY_4
+import io.github.aj8gh.aok.util.EX1
 import io.github.aj8gh.aok.util.INPUT_PROVIDER_PART_1
 import io.github.aj8gh.aok.util.INPUT_PROVIDER_PART_2
 import org.junit.jupiter.params.ParameterizedTest
@@ -26,6 +28,10 @@ class Day4Test {
     private fun inputProviderPart1() = getInput(DAY_4, 16, 7990)
 
     @JvmStatic
-    private fun inputProviderPart2() = getInput(DAY_4, 0, 0)
+    private fun inputProviderPart2() = getInputNumbered(
+      DAY_4,
+      Pair(EX1, 16),
+      answer = 0,
+    )
   }
 }
