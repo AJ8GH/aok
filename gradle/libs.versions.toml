@@ -9,6 +9,7 @@ kotest = "6.0.4"
 slf4j = "2.0.17"
 
 [plugins]
+idea = { id = "idea" }
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 kover = { id = "org.jetbrains.kotlinx.kover", version.ref = "kover" }
 java-test-fixtures = { id = "java-test-fixtures" }

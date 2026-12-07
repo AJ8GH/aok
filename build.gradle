@@ -2,18 +2,24 @@ plugins {
   alias libs.plugins.kotlin.jvm
   alias libs.plugins.kover
   alias libs.plugins.java.test.fixtures
+  alias libs.plugins.idea
 }
 
 allprojects {
   apply plugin: libs.plugins.kotlin.jvm.get().pluginId
   apply plugin: libs.plugins.kover.get().pluginId
   apply plugin: libs.plugins.java.test.fixtures.get().pluginId
+  apply plugin: libs.plugins.idea.get().pluginId
 
   group = groupId
   version = projectVersion
 
   repositories {
-    mavenLocal()
+    // mavenLocal {
+    //   content {
+    //     excludeGroupByRegex 'org\\.jetbrains.*'
+    //   }
+    // }
     mavenCentral()
   }
 
@@ -27,6 +33,13 @@ allprojects {
 
   kotlin {
     jvmToolchain(libs.versions.java.get().toInteger())
+  }
+
+  idea {
+    module {
+      downloadSources = true
+      downloadJavadoc = true
+    }
   }
 }
 

@@ -13,19 +13,19 @@ class Day5Test {
   @ParameterizedTest
   @MethodSource(INPUT_PROVIDER_PART_1)
   fun part1(input: List<String>, expected: Int) =
-    assertEquals(expected, part1(input))
+    assertEquals(expected, part1(input.first()))
 
   @ParameterizedTest
   @MethodSource(INPUT_PROVIDER_PART_2)
   fun part2(input: List<String>, expected: Int) =
-    assertEquals(expected, part2(input))
+    assertEquals(expected, part2(input.first()))
 
   companion object {
 
     @JvmStatic
-    private fun inputProviderPart1() = getInput(DAY_5, 0, 0)
+    private fun inputProviderPart1() = getInput(DAY_5, 4268, 17816)
 
     @JvmStatic
-    private fun inputProviderPart2() = getInput(DAY_5, 0, 0)
+    private fun inputProviderPart2() = getInput(DAY_5, 35332647, 39998223)
   }
 }
